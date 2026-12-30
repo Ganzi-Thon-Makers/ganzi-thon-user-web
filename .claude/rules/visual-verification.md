@@ -1,3 +1,8 @@
+---
+paths:
+  - ".claude/agents/ganzi-visual-verifier.md"
+---
+
 # 시각 검증 규칙
 
 Figma와 실제 렌더를 비교할 때는 눈에 띄는 차이보다 사용자가 읽고, 이해하고, 조작하는 흐름에 영향을 주는 차이를 우선한다.

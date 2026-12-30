@@ -1,3 +1,10 @@
+---
+paths:
+  - "src/**/*.test.{ts,tsx}"
+  - "src/shared/test/**"
+  - "vitest.*"
+---
+
 # 테스트 규칙
 
 ## 도구와 위치

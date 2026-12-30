@@ -1,3 +1,10 @@
+---
+paths:
+  - "src/features/**"
+  - "src/app/api/**"
+  - "src/shared/{api,components,lib,stores}/**"
+---
+
 # 데이터·상태 규칙
 
 ky 2(`prefix`/`baseUrl`, 훅 인자 `{ request }`)와 TanStack Query API는 `node_modules`의 README·docs로 먼저 확인한다.

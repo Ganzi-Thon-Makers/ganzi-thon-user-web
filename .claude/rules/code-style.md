@@ -1,3 +1,8 @@
+---
+paths:
+  - "src/**/*.{ts,tsx}"
+---
+
 # 코드 스타일
 
 포맷(따옴표·세미콜론·줄 길이·import 순서·Tailwind class 정렬)은 oxfmt가 단일 기준이다. 수동 포맷 규칙을 더하지 않는다. 파일 이름 규칙은 `architecture.md`.
