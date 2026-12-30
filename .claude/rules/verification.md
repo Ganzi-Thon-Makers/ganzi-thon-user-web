@@ -1,3 +1,11 @@
+---
+paths:
+  - "src/**"
+  - "/*.{json,ts,mts,mjs,yml,yaml}"
+  - ".github/**"
+  - ".claude/hooks/**"
+---
+
 # 검증 규칙
 
 주장을 증명할 수 있는 가장 작은 검증부터 실행한다. 완료 보고 전에는 `CLAUDE.md`의 필수 검증(`pnpm check`, `pnpm test:run`)을 통과시킨다.

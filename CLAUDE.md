@@ -33,6 +33,7 @@
 
 ## 커밋
 
+- 커밋·푸시·이슈·PR 작업 전에 `.claude/rules/git-workflow.md`를 읽는다. git 명령만으로는 자동 로드되지 않는다.
 - 메시지는 Conventional Commits, 제목은 한글로 쓴다. 예) `feat(posts): 게시글 목록 필터 추가`
 - 훅이 실패하면 원인을 고치고 다시 커밋한다. `LEFTHOOK=0`이나 `--no-verify`로 건너뛰지 않는다.
 

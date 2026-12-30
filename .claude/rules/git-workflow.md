@@ -1,3 +1,10 @@
+---
+paths:
+  - ".github/**"
+  - "lefthook.yml"
+  - "commitlint.config.mjs"
+---
+
 # Git·커밋·PR
 
 - 커밋·푸시·PR 생성은 사용자가 명시적으로 요청한 경우에만 실행한다.

@@ -1,3 +1,9 @@
+---
+paths:
+  - "src/**/*.tsx"
+  - "src/styles/**"
+---
+
 # 컴포넌트 가이드
 
 Base UI(`@base-ui/react`) API는 `node_modules`의 README·docs로 먼저 확인한다. 컴포넌트를 어디에 둘지는 `architecture.md`의 "배치".

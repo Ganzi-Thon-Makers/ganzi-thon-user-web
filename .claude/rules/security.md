@@ -1,3 +1,15 @@
+---
+paths:
+  - "src/app/api/**"
+  - "src/features/auth/**"
+  - "src/shared/api/**"
+  - "src/shared/lib/login-return*"
+  - "src/features/stamp/**"
+  - "src/proxy.ts"
+  - "next.config.ts"
+  - ".env*"
+---
+
 # 보안 규칙
 
 인증, 외부 링크, 파일 업로드, 헤더, 토큰을 다룰 때 읽는다.
